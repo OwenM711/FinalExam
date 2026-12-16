@@ -26,6 +26,9 @@
         },
         {
             "m_Id": "7b40d66bfb1f4522a5ad19c7f002d9b7"
+        },
+        {
+            "m_Id": "ace9555bcea44da988214506f98f2369"
         }
     ],
     "m_Keywords": [],
@@ -1307,6 +1310,9 @@
         },
         {
             "m_Id": "7b40d66bfb1f4522a5ad19c7f002d9b7"
+        },
+        {
+            "m_Id": "ace9555bcea44da988214506f98f2369"
         }
     ]
 }
@@ -1492,9 +1498,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -397.333251953125,
-            "y": 200.6667022705078,
-            "width": 131.33340454101563,
+            "x": -477.3334045410156,
+            "y": 206.00001525878906,
+            "width": 131.33334350585938,
             "height": 120.00001525878906
         }
     },
@@ -1635,7 +1641,7 @@
     "m_ShaderOutputName": "Smoothness",
     "m_StageCapability": 2,
     "m_CustomBinding": "",
-    "m_Value": 1.0,
+    "m_Value": 0.0,
     "m_DefaultValue": 0.5,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -3110,6 +3116,42 @@
     "m_SupportsLODCrossFade": false,
     "m_CustomEditorGUI": "",
     "m_SupportVFX": false
+}
+
+{
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.ColorShaderProperty",
+    "m_ObjectId": "ace9555bcea44da988214506f98f2369",
+    "m_Guid": {
+        "m_GuidSerialized": "25899a35-7f1f-49cc-b7a6-6af03fda7dfd"
+    },
+    "promotedFromAssetID": "",
+    "promotedFromCategoryName": "",
+    "promotedOrdering": -1,
+    "m_Name": "BaseColor",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "BaseColor",
+    "m_DefaultReferenceName": "_BaseColor",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "hideConnector": false,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+    },
+    "isMainColor": false,
+    "m_ColorMode": 0
 }
 
 {
